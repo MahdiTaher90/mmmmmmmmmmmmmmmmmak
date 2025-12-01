@@ -1,0 +1,20 @@
+{
+  "name": "Karkas Soorati",
+  "short_name": "Karkas",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ff6600",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "1000x1000",
+      "type": "image/png"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "1000x1000",
+      "type": "image/png"
+    }
+  ]
+}
